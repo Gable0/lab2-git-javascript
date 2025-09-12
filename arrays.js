@@ -16,3 +16,16 @@ export function sum(arr){
 	}
 	return arr.reduce((acc, num_ => acc + num, 0);
 }
+
+/**
+*Calculate average of array
+*@param {numbers[]} arr - array of numbers
+*@returns average vaule 
+*/ 
+
+export function average(arr){
+	if(!Array.isArray(arr)){
+                throw new Error('Input must be an array);
+        }
+	return sum(arr) / arr.length; 
+}
