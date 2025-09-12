@@ -19,3 +19,8 @@ node index.js
 
 ##License
 MIT
+
+##Features
+**Math utilities**: basic aritmatic, factorial, power operations
+**String utilities**: reverse, capitalize, palindrome checking
+**Array utilities**: sum, average, filtering, duplicate removal
