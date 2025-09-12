@@ -29,3 +29,23 @@ export function average(arr){
         }
 	return sum(arr) / arr.length; 
 }
+
+export function filterEven(arr){
+        if(!Array.isArray(arr)){
+                throw new Error('Input must be an array);
+        }
+        return arr.filter(num => num % 2 === 0);
+}
+
+/**
+*filter for odd  numbers
+*@param {numbers[]} - array of numbers
+*@returns {numbers[]} array of odd numbers
+*/
+
+export function filterEven(arr){
+        if(!Array.isArray(arr)){
+                throw new Error('Input must be an array);
+        }
+        return arr.filter(num => num % 2 !== 0);
+}
