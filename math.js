@@ -17,6 +17,7 @@ export function add(a, b) {
 	return a + b;
 }
 
+/**
 *Subtract two numbers
 *@param {number} a - First number
 *@param {number} b - Second number
@@ -27,6 +28,7 @@ export function subtract(a, b) {
 	return a - b;
 }
 
+/**
 *Multiply two numbers
 *@param {number} a - First number
 *@param {number} b - Second number
@@ -37,6 +39,7 @@ export function multiply(a, b) {
 	return a * b;
 }
 
+/**
 *Divide two numbers
 *@param {number} a - First number
 *@param {number} b - Second number
@@ -51,6 +54,7 @@ export function divide(a, b) {
 	return a / b;
 }
 
+/**
 *Calculate power
 *@param {number} base - Base number
 *@param {number} exponent - Exponent
@@ -61,6 +65,7 @@ export function power(base, exponent){
 	return Math.pow(base, exponent)
 }
 
+/**
 *Calculate square root
 *@param {number} n - number to find square root of
 *@returns {number} square root
@@ -74,6 +79,7 @@ export function sqrt(n){
 	return Math.sqrt(n);
 }
 
+/**
 *Calculate factorial
 *@param {number} n - number to calculate factorial of
 *@param {number} Factorial of n
