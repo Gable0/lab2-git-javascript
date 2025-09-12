@@ -30,6 +30,12 @@ export function average(arr){
 	return sum(arr) / arr.length; 
 }
 
+/**
+*filter for even  numbers
+*@param {numbers[]} arr - array of numbers
+*@returns {numbers[]} array of even numbers
+*/
+
 export function filterEven(arr){
         if(!Array.isArray(arr)){
                 throw new Error('Input must be an array);
@@ -39,7 +45,7 @@ export function filterEven(arr){
 
 /**
 *filter for odd  numbers
-*@param {numbers[]} - array of numbers
+*@param {numbers[]} arr - array of numbers
 *@returns {numbers[]} array of odd numbers
 */
 
@@ -49,3 +55,17 @@ export function filterEven(arr){
         }
         return arr.filter(num => num % 2 !== 0);
 }
+
+/**
+*Remove duplicates
+*@param {Array} arr - array with possible duplicates
+*@returns {Array} array with unique values
+*/
+
+export function removeDuplicates(arr){
+	if(!Array.isArray(arr)){
+                throw new Error('Input must be an array);
+        }
+	return[...new Set(arr)];
+}
+
