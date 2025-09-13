@@ -14,6 +14,13 @@
 */
 
 export function add(a, b) {
+	if((typeof a !== "number") || (typeof b !== "number")){
+		throw new Error("Cannot add strings");
+	}
+	//my test
+	if (!Number.isFinite(a) || !Number.isFinite(b)) {
+    		throw new Error("Inputs must be finite numbers");
+	}
 	return a + b;
 }
 

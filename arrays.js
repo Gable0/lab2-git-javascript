@@ -14,6 +14,10 @@ export function sum(arr){
 	if(!Array.isArray(arr)){
 		throw new Error('Input must be an array');
 	}
+	//my test
+	if(!arr.every(n => typeof n === 'number')){
+		throw new Error('Array must contain only numbers');
+	}
 	return arr.reduce((acc, num) => acc + num, 0);
 }
 

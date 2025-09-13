@@ -13,6 +13,10 @@ export function reverse(str){
 	if(typeof str !== 'string'){
 		throw new Error('input must be a string');
 	}
+	//my test
+	if(str.length === 0){
+		throw new Error('Input must be a non-empty string');
+	}
 	return str.split('').reverse().join('');
 }
 

@@ -21,7 +21,15 @@ describe('Math Module', () => {
 		it('should throw error when dividing by zero', () => {
 			assert.throws(() => math.divide(10, 0), /Cannot divide by zero/);
 		});
-});
+		it('should throw error when adding strings', () => {
+			assert.throws(() => math.add("two", "five"), /Cannot add strings/);
+		});
+		//my test
+		it('should throw an error when adding non-finite numbers', () => {
+			assert.throws(() => math.add(Infinity, 2), /finite numbers/);
+		});
+			
+	});
 
 	describe('Advanced operations', () => {
 		it('should calculate power correctly', () => {
@@ -29,7 +37,7 @@ describe('Math Module', () => {
 		});
 		it('should throw Error for negative square root', () => {
 			assert.throws(() => math.sqrt(-4), /Cannot calculate square root of negative number/); 
-		});
+		}); 
 	});
 });
 
@@ -40,6 +48,10 @@ describe('String Module', () => {
 		});
 		it('should throw error for non-string input to reverse', () => {
 			assert.throws(() => strings.reverse(123), /input must be a string/);
+		});
+		//my test
+		it('should throw error when reversing an empty string', () => {
+			assert.throws(() => strings.reverse(''), /Input must be a non-empty string/);
 		});
 	});
 });
@@ -52,6 +64,10 @@ describe('Array Module', () => {
 		});
 		it('should throw error for empty array average', () => { 
 			assert.throws(() => arrays.average([]), /Input must be a non-empty array/);
+		});
+		//my test
+		it('should throw error when array contains non-numeric value', () => {
+			assert.throws(() => arrays.sum([1, '2', 3]), /only numbers/); 
 		});
 	});
 });
