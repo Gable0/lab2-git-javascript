@@ -12,9 +12,9 @@
 
 export function sum(arr){
 	if(!Array.isArray(arr)){
-		throw new Error('Input must be an array);
+		throw new Error('Input must be an array');
 	}
-	return arr.reduce((acc, num_ => acc + num, 0);
+	return arr.reduce((acc, num) => acc + num, 0);
 }
 
 /**
@@ -24,34 +24,34 @@ export function sum(arr){
 */ 
 
 export function average(arr){
-	if(!Array.isArray(arr)){
-                throw new Error('Input must be an array);
+	if(!Array.isArray(arr) || arr.length === 0){
+                throw new Error('Input must be a non-empty array');
         }
 	return sum(arr) / arr.length; 
 }
 
 /**
-*filter for even  numbers
+*filter for even numbers
 *@param {numbers[]} arr - array of numbers
 *@returns {numbers[]} array of even numbers
 */
 
 export function filterEven(arr){
         if(!Array.isArray(arr)){
-                throw new Error('Input must be an array);
+                throw new Error('Input must be an array');
         }
         return arr.filter(num => num % 2 === 0);
 }
 
 /**
-*filter for odd  numbers
+*filter for odd numbers
 *@param {numbers[]} arr - array of numbers
 *@returns {numbers[]} array of odd numbers
 */
 
-export function filterEven(arr){
+export function filterOdd(arr){
         if(!Array.isArray(arr)){
-                throw new Error('Input must be an array);
+                throw new Error('Input must be an array');
         }
         return arr.filter(num => num % 2 !== 0);
 }
@@ -64,7 +64,7 @@ export function filterEven(arr){
 
 export function removeDuplicates(arr){
 	if(!Array.isArray(arr)){
-                throw new Error('Input must be an array);
+                throw new Error('Input must be an array');
         }
 	return[...new Set(arr)];
 }
